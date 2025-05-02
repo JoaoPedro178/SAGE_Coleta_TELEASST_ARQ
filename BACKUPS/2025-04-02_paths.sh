@@ -1,0 +1,15 @@
+#!/bin/bash
+
+#### DIRETORIOS
+APLICACAO="/home/celeo/CELEO/Coleta_TELEASST"
+TEMP="${APLICACAO}/TEMP"
+RESULT="${APLICACAO}/RESULT"
+BHARQS_2021="/buffer-bh/bharqs/backup/BHARQS_2021"
+
+#### ARQUIVOS
+#BUFFER="${APLICACAO}/TEMP/buffer"
+#BUFFER_1="${APLICACAO}/TEMP/buffer_1"
+#BUFFER_2="${APLICACAO}/TEMP/buffer_2"
+#ARQUIVOS_2021="${APLICACAO}/TEMP/bhlia_2021"
+DADOS_2021="/buffer-bh/bharqs/backup/2021_lia_h.dados"
+RESULT_DADOS_2021="${APLICACAO}/RESULT/dados_2021_12.csv"
